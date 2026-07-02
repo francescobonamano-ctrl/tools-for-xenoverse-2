@@ -1,0 +1,6 @@
+*.sav
+*.cpk
+*.bak
+*.log
+cache/
+temp/
