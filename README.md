@@ -4,13 +4,15 @@ A collection of tools for **Dragon Ball Xenoverse 2** created and maintained by 
 
 ## Included tools
 
-- **XV2 Avatar Replacer 2.0** — Replace a CAC with supported roster characters, including compatible skills, animations, auras, and mobile tails in Conton City.
+- **XV2 Avatar Replacer 2.0.2** — Replace a CAC with supported roster characters, including compatible skills, animations, auras, and mobile tails in Conton City.
+- **XV2 Avatar Replacer All Costume Edition** — An alternate Avatar Replacer edition with support for all costumes.
 - **XV2 Moveset Mixer v1.0.5** — Mix and apply compatible character movesets.
-- **XV2 Skill Forge** — Create and edit custom Xenoverse 2 skills.
 
 ## Downloads
 
-Download the latest ZIP packages from the repository's **Releases** section.
+- [Download XV2 Avatar Replacer 2.0.2](https://github.com/francescobonamano-ctrl/tools-for-xenoverse-2/releases/download/v1.0.0/XV2.Avatar.Replacer.2.0.2.rar)
+- [Download XV2 Avatar Replacer All Costume Edition](https://github.com/francescobonamano-ctrl/tools-for-xenoverse-2/releases/download/v1.0.0/XV2.Avatar.Replacer.All.Costume.Edition.zip)
+- [Download XV2 Moveset Mixer v1.0.5](https://github.com/francescobonamano-ctrl/tools-for-xenoverse-2/releases/download/v1.0.0/XV2.Moveset.Mixer.v1.0.5.zip)
 
 ## Important
 
